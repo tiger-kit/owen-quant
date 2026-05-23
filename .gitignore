@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+*.egg-info/
+
+# 临时 wheel
+.wheels/
+
+# 数据缓存（GB 级，不入库）
+data_cache/
+
+# Paper trading 运行时状态（每台机器独立维护）
+paper_state.json
+paper.log
+paper_loop.out
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
